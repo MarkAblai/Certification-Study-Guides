@@ -10,8 +10,8 @@ Interactive PBQ practice from the published objectives.
 4. [PBQ Set 4](https://claude.ai/artifact/MQnojkXny2ZA4YEWShfneo)
 5. [PBQ Set 5](https://claude.ai/artifact/Y4ajFxp7mQM1vm6ZqwLHmV)
 6. [PBQ Set 6](https://claude.ai/artifact/3GLxnK2maji9Y6wfvTT7mz)
-7. 
-8. ...
+7. [PBQ Set 7](https://claude.ai/artifact/TgdCvaFcJPFumRDKHzCqj8)
+8. [PBQ Set 8](
 9. [PBQ Set 9](https://claude.ai/code/artifact/cb9ec969-21b1-40c8-b086-3f56312a43cf)
    
 
