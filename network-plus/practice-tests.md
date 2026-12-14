@@ -36,6 +36,18 @@ PBQs come first on the real exam and eat time — a common strategy is to flag t
 
 ---
 
+## Subnetting Practice
+ 
+Subnetting shows up across the exam, both in multiple choice and in PBQs, so speed matters. These sites generate unlimited random questions, so you can drill until it becomes automatic.
+ 
+| Site | What it's good for |
+|------|--------------------|
+| [Subnetting Questions](http://www.subnettingquestions.com/) | Random one-at-a-time questions (network address, broadcast, host range, etc.) with instant answers |
+| [Subnetting.org](http://subnetting.org/) | Timed drills across multiple question types, good for building speed |
+| [Subnetting Practice](https://subnettingpractice.com/) | Full subnet breakdown problems with step-by-step answers to check your work |
+ 
+> **Tip:** Aim to solve a /24 to /30 problem in under 30 seconds before exam day.
+
 ## External practice questions
 
 **[Professor Messer — N10-009 Pop Quizzes](https://www.professormesser.com/category/network-plus/n10-009/n10-009-pop-quiz/)**
