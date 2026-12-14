@@ -34,8 +34,6 @@ Interactive PBQ practice from the published objectives.
 
 PBQs come first on the real exam and eat time — a common strategy is to flag them, clear the multiple choice, and come back with whatever's left. Practicing the format matters more than practicing the specific scenarios, since you don't want the interface to be the thing slowing you down.
 
----
-
 ## Subnetting Practice
  
 Subnetting shows up across the exam, both in multiple choice and in PBQs, so speed matters. These sites generate unlimited random questions, so you can drill until it becomes automatic.
